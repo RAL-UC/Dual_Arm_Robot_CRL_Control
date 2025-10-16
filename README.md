@@ -19,7 +19,7 @@ Version 1.0  - 2025.10.15
 *Copyright (c) 2025 Robotics and Automation Laboratory of Pontificia Universidad
  Catolica de Chile under MIT License. See LICENSE.txt file.*
 
-*Source: https://github.com/RAL-UC/Dual_Arm_Robot_CRL_Control*
+*Source: https://github.com/RAL-UC/Dual_Arm_Robot_RL_Compliant_Control*
 
 ---
 ![Dual-arm mobile manipulator](images/DAMM.png)
