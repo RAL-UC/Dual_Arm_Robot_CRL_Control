@@ -1,6 +1,6 @@
 # Dual-Arm Robot RL-based Compliant Control
 
-The code provide implements:
+The code provided includes:
 
 1. The simulation of a dual-arm robot (DAR) composed of two Franka FR3 arms
    in MuJoCo.
