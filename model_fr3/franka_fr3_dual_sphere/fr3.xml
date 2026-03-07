@@ -1,0 +1,438 @@
+<mujoco model="fr3">
+  <compiler angle="radian" meshdir="assets" balanceinertia= "true" autolimits="true"/>
+
+  <option timestep="0.001" integrator="implicitfast" iterations="50" solver="Newton" impratio="5" noslip_iterations="5" tolerance="1e-8" cone="elliptic" density= "1.2" viscosity="0.00002">
+  <flag actuation="enable" gravity="enable" warmstart="enable" />
+  </option>
+
+  <default>
+    <default class="fr3">
+      <default class="visual">
+        <geom type="mesh" group="2" contype="0" mass = "0.0" conaffinity="0"/>
+      </default>
+      <default class="collision">
+        <geom type="mesh" group="3" mass="0" density="0"/>
+      </default>
+      <site size="1" rgba="0.5 0.5 0.5 0.3" group="4"/>
+    </default>
+  </default>
+
+  <asset>
+    <material name="black" rgba=".2 .2 .2 1"/>
+    <material name="white" rgba="1 1 1 1"/>
+    <material name="red" rgba="1 0.072272 0.039546 1"/>
+    <material name="gray" rgba="0.863156 0.863156 0.863157 1"/>
+    <material name="button_green" rgba="0.102241 0.571125 0.102242 1"/>
+    <material name="button_red" rgba="0.520996 0.008023 0.013702 1"/>
+    <material name="button_blue" rgba="0.024157 0.445201 0.737911 1"/>
+
+    <mesh file="link0_0.obj"/>
+    <mesh file="link0_1.obj"/>
+    <mesh file="link0_2.obj"/>
+    <mesh file="link0_3.obj"/>
+    <mesh file="link0_4.obj"/>
+    <mesh file="link0_5.obj"/>
+    <mesh file="link0_6.obj"/>
+    <mesh file="link1.obj"/>
+    <mesh file="link2.obj"/>
+    <mesh file="link3_0.obj"/>
+    <mesh file="link3_1.obj"/>
+    <mesh file="link4_0.obj"/>
+    <mesh file="link4_1.obj"/>
+    <mesh file="link5_0.obj"/>
+    <mesh file="link5_1.obj"/>
+    <mesh file="link5_2.obj"/>
+    <mesh file="link6_0.obj"/>
+    <mesh file="link6_1.obj"/>
+    <mesh file="link6_2.obj"/>
+    <mesh file="link6_3.obj"/>
+    <mesh file="link6_4.obj"/>
+    <mesh file="link6_5.obj"/>
+    <mesh file="link6_6.obj"/>
+    <mesh file="link6_7.obj"/>
+    <mesh file="link7_0.obj"/>
+    <mesh file="link7_1.obj"/>
+    <mesh file="link7_2.obj"/>
+    <mesh file="link7_3.obj"/>
+    <mesh file="hand.obj"/>
+    <mesh file="finger.obj"/>
+    <mesh file="semi_sphere.obj"/>
+   
+    <mesh name="link0_coll" file="link0.stl"/>
+    <mesh name="link1_coll" file="link1.stl"/>
+    <mesh name="link2_coll" file="link2.stl"/>
+    <mesh name="link3_coll" file="link3.stl"/>
+    <mesh name="link4_coll" file="link4.stl"/>
+    <mesh name="link5_coll" file="link5.stl"/>
+    <mesh name="link6_coll" file="link6.stl"/>
+    <mesh name="link7_coll" file="link7.stl"/>
+    <mesh name="hand_coll" file="hand.stl"/>
+    <mesh name="semi_sphere_coll_1" file="semi_sphere_1.stl"/>
+    <mesh name="semi_sphere_coll_2" file="semi_sphere_2.stl"/>
+    <mesh name="semi_sphere_coll_3" file="semi_sphere_3.stl"/>
+    <mesh name="semi_sphere_coll_4" file="semi_sphere_4.stl"/>
+    <mesh name="semi_sphere_coll_5" file="semi_sphere_5.stl"/>
+    <mesh name="semi_sphere_coll_6" file="semi_sphere_6.stl"/>
+    <mesh name="semi_sphere_coll_7" file="semi_sphere_7.stl"/>
+    <mesh name="semi_sphere_coll_8" file="semi_sphere_8.stl"/>
+    <mesh name="semi_sphere_coll_9" file="semi_sphere_9.stl"/>
+    <mesh name="semi_sphere_coll_10" file="semi_sphere_10.stl"/>
+    <mesh name="semi_sphere_coll_11" file="semi_sphere_11.stl"/>
+    <mesh name="semi_sphere_coll_12" file="semi_sphere_12.stl"/>
+    <mesh name="semi_sphere_coll_13" file="semi_sphere_13.stl"/>
+    <mesh name="semi_sphere_coll_14" file="semi_sphere_14.stl"/>
+    <mesh name="semi_sphere_coll_15" file="semi_sphere_15.stl"/>
+    <mesh name="semi_sphere_coll_16" file="semi_sphere_16.stl"/>
+    <mesh name="semi_sphere_coll_17" file="semi_sphere_17.stl"/>
+    <mesh name="semi_sphere_coll_18" file="semi_sphere_18.stl"/>
+    <mesh name="semi_sphere_coll_19" file="semi_sphere_19.stl"/>
+    <mesh name="semi_sphere_coll_20" file="semi_sphere_20.stl"/>
+    <mesh name="semi_sphere_coll_21" file="semi_sphere_21.stl"/>
+    <mesh name="semi_sphere_coll_22" file="semi_sphere_22.stl"/>
+    <mesh name="semi_sphere_coll_23" file="semi_sphere_23.stl"/>
+    <mesh name="semi_sphere_coll_24" file="semi_sphere_24.stl"/>
+    <mesh name="semi_sphere_coll_25" file="semi_sphere_25.stl"/>
+    <mesh name="semi_sphere_coll_26" file="semi_sphere_26.stl"/>
+    <mesh name="semi_sphere_coll_27" file="semi_sphere_27.stl"/>
+    <mesh name="semi_sphere_coll_28" file="semi_sphere_28.stl"/>
+    <mesh name="semi_sphere_coll_29" file="semi_sphere_29.stl"/>
+    <mesh name="semi_sphere_coll_30" file="semi_sphere_30.stl"/>
+    <mesh name="semi_sphere_coll_31" file="semi_sphere_31.stl"/>
+    <mesh name="semi_sphere_coll_32" file="semi_sphere_32.stl"/>
+    <mesh name="semi_sphere_coll_33" file="semi_sphere_33.stl"/>
+    <mesh name="semi_sphere_coll_34" file="semi_sphere_34.stl"/>
+    <mesh name="semi_sphere_coll_35" file="semi_sphere_35.stl"/>
+    <mesh name="semi_sphere_coll_36" file="semi_sphere_36.stl"/>
+    <mesh name="semi_sphere_coll_37" file="semi_sphere_37.stl"/>
+    <mesh name="semi_sphere_coll_38" file="semi_sphere_38.stl"/>
+    <mesh name="semi_sphere_coll_39" file="semi_sphere_39.stl"/>
+    <mesh name="semi_sphere_coll_40" file="semi_sphere_40.stl"/>
+    <mesh name="semi_sphere_coll_41" file="semi_sphere_41.stl"/>
+    <mesh name="semi_sphere_coll_42" file="semi_sphere_42.stl"/>
+    <mesh name="semi_sphere_coll_43" file="semi_sphere_43.stl"/>
+    <mesh name="semi_sphere_coll_44" file="semi_sphere_44.stl"/>
+    <mesh name="semi_sphere_coll_45" file="semi_sphere_45.stl"/>
+    <mesh name="semi_sphere_coll_46" file="semi_sphere_46.stl"/>
+    <mesh name="semi_sphere_coll_47" file="semi_sphere_47.stl"/>
+    <mesh name="semi_sphere_coll_48" file="semi_sphere_48.stl"/>
+    <mesh name="semi_sphere_coll_49" file="semi_sphere_49.stl"/>
+    <mesh name="semi_sphere_coll_50" file="semi_sphere_50.stl"/>
+    <mesh name="semi_sphere_coll_51" file="semi_sphere_51.stl"/>
+    <mesh name="semi_sphere_coll_52" file="semi_sphere_52.stl"/>
+    <mesh name="semi_sphere_coll_53" file="semi_sphere_53.stl"/>
+    <mesh name="semi_sphere_coll_54" file="semi_sphere_54.stl"/>
+    <mesh name="semi_sphere_coll_55" file="semi_sphere_55.stl"/>
+    <mesh name="semi_sphere_coll_56" file="semi_sphere_56.stl"/>
+    <mesh name="semi_sphere_coll_57" file="semi_sphere_57.stl"/>
+    <mesh name="semi_sphere_coll_58" file="semi_sphere_58.stl"/>
+    <mesh name="semi_sphere_coll_59" file="semi_sphere_59.stl"/>
+    <mesh name="semi_sphere_coll_60" file="semi_sphere_60.stl"/>
+    <mesh name="semi_sphere_coll_61" file="semi_sphere_61.stl"/>
+    <mesh name="semi_sphere_coll_62" file="semi_sphere_62.stl"/>
+    <mesh name="semi_sphere_coll_63" file="semi_sphere_63.stl"/>
+    <mesh name="semi_sphere_coll_64" file="semi_sphere_64.stl"/>
+
+    <mesh name="semi_sphere_coll_1_31" file="semi_sphere_1_31.stl"/>
+    <mesh name="semi_sphere_coll_32_63" file="semi_sphere_32_63.stl"/>
+
+  </asset>
+
+  <worldbody>
+
+    <body name="base_r" childclass="fr3" pos="0 0.45 0">
+      <body name="fr3_link0_r">
+        <geom mesh="link0_0" material="black" class="visual"/>
+        <geom mesh="link0_1" material="white" class="visual"/>
+        <geom mesh="link0_2" material="white" class="visual"/>
+        <geom mesh="link0_3" material="white" class="visual"/>
+        <geom mesh="link0_4" material="white" class="visual"/>
+        <geom mesh="link0_5" material="red" class="visual"/>
+        <geom mesh="link0_6" material="black" class="visual"/>
+        <geom name="fr3_link0_collision_r" mesh="link0_coll" mass = "0.1" class="collision"/>
+        <body name="fr3_link1_r" pos="0 0 0.333">
+          <inertial pos="4.128e-07 -0.0181251 -0.0386036" mass="2.92747" fullinertia='0.0186029651 0.0181195421 0.0053883661 1.3296e-05 -0.0001140944 5.33017e-05'/>
+          <joint name="fr3_joint1_r" axis="0 0 1" range="-2.7437 2.7437" damping="1.88420248" armature="0.13551108" frictionloss= "0.57480205"/>
+          <geom name="fr3_link1_collision_r" class="collision" mesh="link1_coll"/>
+          <geom material="white" mesh="link1" class="visual"/>
+          <body name="fr3_link2_r" quat="1 -1 0 0">
+            <inertial pos="0.00318289 -0.0743222 0.00881461" mass="2.93554" fullinertia='0.0248426123 0.0200510561 0.0448935091 0.0012852153 0.0047668011 -0.0077993576'/>
+            <joint name="fr3_joint2_r" axis="0 0 1" range="-1.7837 1.7837" damping="1.68416389" armature="0.18907135" frictionloss="0.40206179"/>
+            <geom material="white" mesh="link2" class="visual"/>
+            <geom name="fr3_link2_collision_r" class="collision" mesh="link2_coll"/>
+            <body name="fr3_link3_r" pos="0 -0.316 0" quat="1 1 0 0">
+              <inertial pos="0.0407016 -0.00482006 -0.0289731" mass="2.2449" fullinertia='0.0206960046 0.0129617222 0.0083748603 0.0006503378 -0.0086867454 -0.0046382675'/>
+              <joint name="fr3_joint3_r" axis="0 0 1" range="-2.9007 2.9007" damping="1.57413565" armature="0.0" frictionloss= "0.55783993"/>
+              <geom mesh="link3_0" material="white" class="visual"/>
+              <geom mesh="link3_1" material="black" class="visual"/>
+              <geom name="fr3_link3_collision_r" class="collision" mesh="link3_coll"/>
+              <body name="fr3_link4_r" pos="0.0825 0 0" quat="1 1 0 0">
+                <inertial pos="-0.0459101 0.0630493 -0.00851879" mass="2.6156" fullinertia='0.0189656777 0.021260554 0.0216050853 0.0087442604 0.0154882253 -0.0050592943'/>
+                <joint name="fr3_joint4_r" axis="0 0 1" range="-3.0421 -0.1518" damping="1.9218415" armature="0.10744344" frictionloss= "0.39441107"/>
+                <geom mesh="link4_0" material="white" class="visual"/>
+                <geom mesh="link4_1" material="black" class="visual"/>
+                <geom name="fr3_link4_collision_r" class="collision" mesh="link4_coll"/>
+                <body name="fr3_link5_r" pos="-0.0825 0.384 0" quat="1 -1 0 0">
+                  <inertial pos="-0.00160396 0.0292536 -0.0972966" mass="2.32712" fullinertia='0.0274316356 0.0250087792 0.0024232492 -0.0054626383 -0.0045776221 0.0072115131'/>
+                  <joint name="fr3_joint5_r" axis="0 0 1" range="-2.8065 2.8065" damping="0.76084705" armature="0.02534757" frictionloss= "0.61103839"/>
+                  <geom mesh="link5_0" material="white" class="visual"/>
+                  <geom mesh="link5_1" material="white" class="visual"/>
+                  <geom mesh="link5_2" material="black" class="visual"/>
+                  <geom name="fr3_link5_collision_r" class="collision" mesh="link5_coll"/>
+                  <body name="fr3_link6_r" quat="1 1 0 0">
+                    <inertial pos="0.0597131 -0.0410295 -0.0101693" mass="1.81704" fullinertia='0.000724256 0.0072530249 0.0065288729 0.0021884556 0.0004615138 -0.0006002451'/>
+                    <joint name="fr3_joint6_r" axis="0 0 1" range="0.5445 4.5169" damping="0.50129414" armature="0.03326198" frictionloss= "0.32274019"/>
+                    <geom mesh="link6_0" material="button_green" class="visual"/>
+                    <geom mesh="link6_1" material="white" class="visual"/>
+                    <geom mesh="link6_2" material="white" class="visual"/>
+                    <geom mesh="link6_3" material="gray" class="visual"/>
+                    <geom mesh="link6_4" material="button_red" class="visual"/>
+                    <geom mesh="link6_5" material="white" class="visual"/>
+                    <geom mesh="link6_6" material="black" class="visual"/>
+                    <geom mesh="link6_7" material="button_blue" class="visual"/>
+                    <geom name="fr3_link6_collision_r" class="collision" mesh="link6_coll"/>
+                    <body name="fr3_link7_r" pos="0.088 0 0" quat="1 1 0 0">
+                      <inertial pos="0.00452258 0.00862619 -0.0161633" mass="0.627143" fullinertia='4.039e-07 2.351e-07 2.838e-07 1.875e-07 -1.593e-07 -2.084e-07'/>
+                      <joint name="fr3_joint7_r" axis="0 0 1" range="-3.0159 3.0159" damping="0.27917696" armature="0.07162674" frictionloss= "0.20971906"/>
+                      <geom mesh="link7_0" material="black" class="visual"/>
+                      <geom mesh="link7_1" material="white" class="visual"/>
+                      <geom mesh="link7_2" material="white" class="visual"/>
+                      <geom mesh="link7_3" material="black" class="visual"/>
+                      <geom name="fr3_link7_collision_r" class="collision" mesh="link7_coll"/>
+                    </body>
+                    <body name="semi_sphere_r" pos="0.088 -0.2 0" euler="1.5708 0 0">
+                      <geom name = "semi_sphere_r_visual" mesh="semi_sphere" euler = "-1.5708 0 0" class="visual" mass = "0.1" material= "gray"/>
+                      <geom name = "semi_sphere_r_collision_1" mesh="semi_sphere_coll_1" class="collision" euler = "3.1416 0 0"/> 
+                      <geom name = "semi_sphere_r_collision_2" mesh="semi_sphere_coll_2" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_3" mesh="semi_sphere_coll_3" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_4" mesh="semi_sphere_coll_4" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_5" mesh="semi_sphere_coll_5" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_6" mesh="semi_sphere_coll_6" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_7" mesh="semi_sphere_coll_7" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_8" mesh="semi_sphere_coll_8" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_9" mesh="semi_sphere_coll_9" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_10" mesh="semi_sphere_coll_10" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_11" mesh="semi_sphere_coll_11" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_12" mesh="semi_sphere_coll_12" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_13" mesh="semi_sphere_coll_13" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_14" mesh="semi_sphere_coll_14" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_15" mesh="semi_sphere_coll_15" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_16" mesh="semi_sphere_coll_16" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_17" mesh="semi_sphere_coll_17" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_18" mesh="semi_sphere_coll_18" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_19" mesh="semi_sphere_coll_19" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_20" mesh="semi_sphere_coll_20" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_21" mesh="semi_sphere_coll_21" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_22" mesh="semi_sphere_coll_22" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_23" mesh="semi_sphere_coll_23" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_24" mesh="semi_sphere_coll_24" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_25" mesh="semi_sphere_coll_25" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_26" mesh="semi_sphere_coll_26" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_27" mesh="semi_sphere_coll_27" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_28" mesh="semi_sphere_coll_28" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_29" mesh="semi_sphere_coll_29" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_30" mesh="semi_sphere_coll_30" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_31" mesh="semi_sphere_coll_31" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_32" mesh="semi_sphere_coll_32" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_33" mesh="semi_sphere_coll_33" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_34" mesh="semi_sphere_coll_34" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_35" mesh="semi_sphere_coll_35" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_36" mesh="semi_sphere_coll_36" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_37" mesh="semi_sphere_coll_37" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_38" mesh="semi_sphere_coll_38" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_39" mesh="semi_sphere_coll_39" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_40" mesh="semi_sphere_coll_40" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_41" mesh="semi_sphere_coll_41" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_42" mesh="semi_sphere_coll_42" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_43" mesh="semi_sphere_coll_43" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_44" mesh="semi_sphere_coll_44" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_45" mesh="semi_sphere_coll_45" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_46" mesh="semi_sphere_coll_46" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_47" mesh="semi_sphere_coll_47" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_48" mesh="semi_sphere_coll_48" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_49" mesh="semi_sphere_coll_49" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_50" mesh="semi_sphere_coll_50" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_51" mesh="semi_sphere_coll_51" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_52" mesh="semi_sphere_coll_52" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_53" mesh="semi_sphere_coll_53" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_54" mesh="semi_sphere_coll_54" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_55" mesh="semi_sphere_coll_55" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_56" mesh="semi_sphere_coll_56" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_57" mesh="semi_sphere_coll_57" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_58" mesh="semi_sphere_coll_58" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_59" mesh="semi_sphere_coll_59" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_60" mesh="semi_sphere_coll_60" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_61" mesh="semi_sphere_coll_61" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_62" mesh="semi_sphere_coll_62" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_63" mesh="semi_sphere_coll_63" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_r_collision_64" mesh="semi_sphere_coll_64" class="collision" euler = "3.1416 0 0"/>
+                      <site name="fr3_end_r" pos="0 0 -0.1" size="0.01" group="0" rgba="1 0 0 1"/>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    
+    <body name="base_l" childclass="fr3" pos="0 -0.45 0">
+      <body name="fr3_link0_l">
+        <geom mesh="link0_0" material="black" class="visual"/>
+        <geom mesh="link0_1" material="white" class="visual"/>
+        <geom mesh="link0_2" material="white" class="visual"/>
+        <geom mesh="link0_3" material="white" class="visual"/>
+        <geom mesh="link0_4" material="white" class="visual"/>
+        <geom mesh="link0_5" material="red" class="visual"/>
+        <geom mesh="link0_6" material="black" class="visual"/>
+        <geom name="fr3_link0_collision_l" mesh="link0_coll" class="collision" mass = "0.1" />
+        <body name="fr3_link1_l" pos="0 0 0.333">
+          <inertial pos="4.128e-07 -0.0181251 -0.0386036" mass="2.92747" fullinertia='0.0186029651 0.0181195421 0.0053883661 1.3296e-05 -0.0001140944 5.33017e-05'/>
+          <joint name="fr3_joint1_l" axis="0 0 1" range="-2.7437 2.7437" damping="1.88420248" armature="0.13551108" frictionloss= "0.57480205"/>
+          <geom name="fr3_link1_collision_l" class="collision" mesh="link1_coll"/>
+          <geom material="white" mesh="link1" class="visual"/>
+          <body name="fr3_link2_l" quat="1 -1 0 0">
+            <inertial pos="0.00318289 -0.0743222 0.00881461" mass="2.93554" fullinertia='0.0248426123 0.0200510561 0.0448935091 0.0012852153 0.0047668011 -0.0077993576'/>
+            <joint name="fr3_joint2_l" axis="0 0 1" range="-1.7837 1.7837" damping="1.68416389" armature="0.18907135" frictionloss="0.40206179"/>
+            <geom material="white" mesh="link2" class="visual"/>
+            <geom name="fr3_link2_collision_l" class="collision" mesh="link2_coll"/>
+            <body name="fr3_link3_l" pos="0 -0.316 0" quat="1 1 0 0">
+              <inertial pos="0.0407016 -0.00482006 -0.0289731" mass="2.2449" fullinertia='0.0206960046 0.0129617222 0.0083748603 0.0006503378 -0.0086867454 -0.0046382675'/>
+              <joint name="fr3_joint3_l" axis="0 0 1" range="-2.9007 2.9007" damping="1.57413565" armature="0.0" frictionloss= "0.55783993"/>
+              <geom mesh="link3_0" material="white" class="visual"/>
+              <geom mesh="link3_1" material="black" class="visual"/>
+              <geom name="fr3_link3_collision_l" class="collision" mesh="link3_coll"/>
+              <body name="fr3_link4_l" pos="0.0825 0 0" quat="1 1 0 0">
+                <inertial pos="-0.0459101 0.0630493 -0.00851879" mass="2.6156" fullinertia='0.0189656777 0.021260554 0.0216050853 0.0087442604 0.0154882253 -0.0050592943'/>
+                <joint name="fr3_joint4_l" axis="0 0 1" range="-3.0421 -0.1518" damping="1.9218415" armature="0.10744344" frictionloss= "0.39441107"/>
+                <geom mesh="link4_0" material="white" class="visual"/>
+                <geom mesh="link4_1" material="black" class="visual"/>
+                <geom name="fr3_link4_collision_l" class="collision" mesh="link4_coll"/>
+                <body name="fr3_link5_l" pos="-0.0825 0.384 0" quat="1 -1 0 0">
+                  <inertial pos="-0.00160396 0.0292536 -0.0972966" mass="2.32712" fullinertia='0.0274316356 0.0250087792 0.0024232492 -0.0054626383 -0.0045776221 0.0072115131'/>
+                  <joint name="fr3_joint5_l" axis="0 0 1" range="-2.8065 2.8065" damping="0.76084705" armature="0.02534757" frictionloss= "0.61103839"/>
+                  <geom mesh="link5_0" material="white" class="visual"/>
+                  <geom mesh="link5_1" material="white" class="visual"/>
+                  <geom mesh="link5_2" material="black" class="visual"/>
+                  <geom name="fr3_link5_collision_l" class="collision" mesh="link5_coll"/>
+                  <body name="fr3_link6_l" quat="1 1 0 0">
+                    <inertial pos="0.0597131 -0.0410295 -0.0101693" mass="1.81704" fullinertia='0.000724256 0.0072530249 0.0065288729 0.0021884556 0.0004615138 -0.0006002451'/>
+                    <joint name="fr3_joint6_l" axis="0 0 1" range="0.5445 4.5169" damping="0.50129414" armature="0.03326198" frictionloss= "0.32274019"/>
+                    <geom mesh="link6_0" material="button_green" class="visual"/>
+                    <geom mesh="link6_1" material="white" class="visual"/>
+                    <geom mesh="link6_2" material="white" class="visual"/>
+                    <geom mesh="link6_3" material="gray" class="visual"/>
+                    <geom mesh="link6_4" material="button_red" class="visual"/>
+                    <geom mesh="link6_5" material="white" class="visual"/>
+                    <geom mesh="link6_6" material="black" class="visual"/>
+                    <geom mesh="link6_7" material="button_blue" class="visual"/>
+                    <geom name="fr3_link6_collision_l" class="collision" mesh="link6_coll"/>
+                    <body name="fr3_link7_l" pos="0.088 0 0" quat="1 1 0 0">
+                      <inertial pos="0.00452258 0.00862619 -0.0161633" mass="0.627143" fullinertia='4.039e-07 2.351e-07 2.838e-07 1.875e-07 -1.593e-07 -2.084e-07'/>
+                      <joint name="fr3_joint7_l" axis="0 0 1" range="-3.0159 3.0159" damping="0.27917696" armature="0.07162674" frictionloss= "0.20971906"/>
+                      <geom mesh="link7_0" material="black" class="visual"/>
+                      <geom mesh="link7_1" material="white" class="visual"/>
+                      <geom mesh="link7_2" material="white" class="visual"/>
+                      <geom mesh="link7_3" material="black" class="visual"/>
+                      <geom name="fr3_link7_collision_l" class="collision" mesh="link7_coll"/>
+                    </body>
+                    <body name="semi_sphere_l" pos="0.088 -0.2 0" euler="1.5708 0 0">
+                      <geom name = "semi_sphere_l_visual" mesh="semi_sphere" euler = "-1.5708 0 0" class="visual" material= "gray" mass = "0.1" />
+                      <geom name = "semi_sphere_l_collision_1" mesh="semi_sphere_coll_1" class="collision" euler = "3.1416 0 0"/> 
+                      <geom name = "semi_sphere_l_collision_2" mesh="semi_sphere_coll_2" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_3" mesh="semi_sphere_coll_3" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_4" mesh="semi_sphere_coll_4" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_5" mesh="semi_sphere_coll_5" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_6" mesh="semi_sphere_coll_6" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_7" mesh="semi_sphere_coll_7" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_8" mesh="semi_sphere_coll_8" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_9" mesh="semi_sphere_coll_9" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_10" mesh="semi_sphere_coll_10" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_11" mesh="semi_sphere_coll_11" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_12" mesh="semi_sphere_coll_12" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_13" mesh="semi_sphere_coll_13" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_14" mesh="semi_sphere_coll_14" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_15" mesh="semi_sphere_coll_15" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_16" mesh="semi_sphere_coll_16" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_17" mesh="semi_sphere_coll_17" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_18" mesh="semi_sphere_coll_18" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_19" mesh="semi_sphere_coll_19" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_20" mesh="semi_sphere_coll_20" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_21" mesh="semi_sphere_coll_21" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_22" mesh="semi_sphere_coll_22" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_23" mesh="semi_sphere_coll_23" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_24" mesh="semi_sphere_coll_24" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_25" mesh="semi_sphere_coll_25" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_26" mesh="semi_sphere_coll_26" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_27" mesh="semi_sphere_coll_27" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_28" mesh="semi_sphere_coll_28" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_29" mesh="semi_sphere_coll_29" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_30" mesh="semi_sphere_coll_30" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_31" mesh="semi_sphere_coll_31" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_32" mesh="semi_sphere_coll_32" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_33" mesh="semi_sphere_coll_33" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_34" mesh="semi_sphere_coll_34" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_35" mesh="semi_sphere_coll_35" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_36" mesh="semi_sphere_coll_36" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_37" mesh="semi_sphere_coll_37" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_38" mesh="semi_sphere_coll_38" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_39" mesh="semi_sphere_coll_39" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_40" mesh="semi_sphere_coll_40" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_41" mesh="semi_sphere_coll_41" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_42" mesh="semi_sphere_coll_42" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_43" mesh="semi_sphere_coll_43" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_44" mesh="semi_sphere_coll_44" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_45" mesh="semi_sphere_coll_45" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_46" mesh="semi_sphere_coll_46" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_47" mesh="semi_sphere_coll_47" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_48" mesh="semi_sphere_coll_48" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_49" mesh="semi_sphere_coll_49" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_50" mesh="semi_sphere_coll_50" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_51" mesh="semi_sphere_coll_51" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_52" mesh="semi_sphere_coll_52" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_53" mesh="semi_sphere_coll_53" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_54" mesh="semi_sphere_coll_54" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_55" mesh="semi_sphere_coll_55" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_56" mesh="semi_sphere_coll_56" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_57" mesh="semi_sphere_coll_57" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_58" mesh="semi_sphere_coll_58" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_59" mesh="semi_sphere_coll_59" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_60" mesh="semi_sphere_coll_60" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_61" mesh="semi_sphere_coll_61" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_62" mesh="semi_sphere_coll_62" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_63" mesh="semi_sphere_coll_63" class="collision" euler = "3.1416 0 0"/>
+                      <geom name = "semi_sphere_l_collision_64" mesh="semi_sphere_coll_64" class="collision" euler = "3.1416 0 0"/>
+                      <site name="fr3_end_l" pos="0 0 -0.1" size="0.01" group="0" rgba="1 0 0 1"/>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+
+  <actuator>
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint1_r" name="fr3_joint1_r" />
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint2_r" name="fr3_joint2_r" />
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint3_r" name="fr3_joint3_r" />
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint4_r" name="fr3_joint4_r" />
+    <motor ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-12 12" joint="fr3_joint5_r" name="fr3_joint5_r" />
+    <motor ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-12 12" joint="fr3_joint6_r" name="fr3_joint6_r" />
+    <motor ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-12 12" joint="fr3_joint7_r" name="fr3_joint7_r" />
+  </actuator>
+
+  <actuator>
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint1_l" name="fr3_joint1_l" />
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint2_l" name="fr3_joint2_l" />
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint3_l" name="fr3_joint3_l" />
+    <motor ctrllimited="true" ctrlrange="-87 87" forcelimited="true" forcerange="-87 87" joint="fr3_joint4_l" name="fr3_joint4_l" />
+    <motor ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-12 12" joint="fr3_joint5_l" name="fr3_joint5_l" />
+    <motor ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-12 12" joint="fr3_joint6_l" name="fr3_joint6_l" />
+    <motor ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-12 12" joint="fr3_joint7_l" name="fr3_joint7_l" />
+  </actuator>
+
+</mujoco>
